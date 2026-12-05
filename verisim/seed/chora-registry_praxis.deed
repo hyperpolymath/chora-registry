@@ -17,8 +17,10 @@
 ;; (ADR 0008). Its id is minted once, from its birth path: the path of
 ;; (former :generation 1 …) when it has moved, else :owner/:name. A move or
 ;; rename adds a (former …) and changes :owner or :name, never :uuid (U1).
-;; :minted-in is gv-clade-index for a repo born before V9 (late registrations
-;; under L1 included) and chora-registry for one born after it.
+;; :minted-in is gv-clade-index for an id minted before V9 (late registrations
+;; made under L1 before L1a included) and chora-registry for one born after V9
+;; or registered late under L1a (CHORA-SPEC v0.4.10). An id already recorded
+;; under gv-clade-index keeps it (U1) unless the owner rules otherwise.
 ;; (retired …) lists a path whose ids were served and withdrawn (ADR 0007
 ;; remints); those ids are never minted again.
 (praxis-deed

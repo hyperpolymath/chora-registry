@@ -37,11 +37,13 @@
   :repo-uuid #uuid"a65b74d8-351a-89d9-a38d-aea470863b03"
   :beholding-chora #uuid"0889b37b-defb-831f-973c-e119500db00e"
   (identity :owner "hyperpolymath" :primary-forge github :prefixed-name "chora-registry")
+  ; CLADE.a2ml rationale, kept as a comment when CA1 withdrew :rationale and
+  ; :assigned (owner ruling 2026-11-19): "This is a governance registry backed
+  ; by a database; governance is the primary purpose" (assigned 2026-03-16).
+  ; The placements are copied from this repo's record in the seed (CA1).
   (clade
-    :primary gv
-    :secondary (db)
-    :assigned "2026-03-16"
-    :rationale "This is a governance registry backed by a database; governance is the primary purpose")
+    (placement :scheme clade-12 :category gv :primary #t)
+    (placement :scheme clade-12 :category db :rank 1))
   (forges
     :github "hyperpolymath/chora-registry"
     :gitlab "hyperpolymath/gv-clade-index"
