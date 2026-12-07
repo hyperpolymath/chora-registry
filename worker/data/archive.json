@@ -301,6 +301,21 @@
     ]
   },
   {
+    "name": "proven-cicd-and-workflows",
+    "github": "hyperpolymath/proven-cicd-and-workflows",
+    "uuid": "9fd47a50-a689-8483-9821-25d475761e6b",
+    "birth": "hyperpolymath/cicd-suite",
+    "generation": 2,
+    "former": [
+      {
+        "generation": 1,
+        "github": "hyperpolymath/cicd-suite",
+        "until": "2026-11-09"
+      }
+    ],
+    "retired": []
+  },
+  {
     "name": "sr71-blackglider",
     "github": "catachresis-colloquium/sr71-blackglider",
     "uuid": "e2917173-e57a-8cac-b17d-c782e6e4e8e7",
