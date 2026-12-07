@@ -29,7 +29,7 @@
 ;; The hyperpolymath estate chora (CHORA-SPEC 9), the registry's birth estate (B1).
   :beholding-chora #uuid"0889b37b-defb-831f-973c-e119500db00e"
   :created         "2026-03-16"
-  :total-repos     330
+  :total-repos     332
 
 ;; The classification scheme the seed's clade codes belong to. judgement, not
 ;; strict: 144 placements were made by best fit or heuristic and await
@@ -2230,5 +2230,30 @@
         :description "A public library of agent skills, the tools that build and verify them from data, and the sealed experiments that show each skill works"
         (lineage :type standalone)
         (placement :scheme clade-12 :category ax :primary #t))
+
+  ;; proven-cicd-and-workflows: born 2026-08-07 as hyperpolymath/cicd-suite,
+  ;; renamed 2026-11-09 (its commit 99d0950). Never registered until
+  ;; 2026-12-07, so a late registration under L1a: minted in chora-registry
+  ;; from the birth path. Placements rm primary, gv secondary, owner-ruled
+  ;; 2026-12-07.
+  (repo :name "proven-cicd-and-workflows" :owner "hyperpolymath"
+        :uuid #uuid"9fd47a50-a689-8483-9821-25d475761e6b" :minted-in chora-registry
+        :description "The estate CI/CD suite: audit actions, reusable gates, the interim CI/gate profiles and the A3 check table"
+        (lineage :type standalone)
+        (placement :scheme clade-12 :category rm :primary #t)
+        (placement :scheme clade-12 :category gv :rank 1)
+        (former :generation 1 :path "hyperpolymath/cicd-suite" :until "2026-11-09"))
+
+  ;; mathesis: born 2026-10-26 as hyperpolymath/mathesis (GitHub creation date;
+  ;; its deed says 2026-10-29). Never registered until 2026-12-07, so a late
+  ;; registration under L1a: minted in chora-registry from the birth path.
+  ;; Placement fv, as its chora deed's (clade) clause records it; owner
+  ;; ruling 2026-12-07 to register it (its deed header keeps its #u5 ids
+  ;; until the U1b remint).
+  (repo :name "mathesis" :owner "hyperpolymath"
+        :uuid #uuid"15063691-b37a-869b-a4de-8e45f808c498" :minted-in chora-registry
+        :description "The maths section of the estate: an atlas of the mathematics in other repositories, theory no single system owns, and methods that apply mathematics to decisions"
+        (lineage :type standalone)
+        (placement :scheme clade-12 :category fv :primary #t))
 
 )

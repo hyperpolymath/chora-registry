@@ -1,7 +1,7 @@
 {
-  "total_repos": 330,
+  "total_repos": 332,
   "total_clades": 12,
-  "generated": "2026-11-27T12:26:08Z",
+  "generated": "2026-12-07T17:47:52Z",
   "clades": [
     {
       "code": "fv",
@@ -19,7 +19,7 @@
         "verified",
         "proofs"
       ],
-      "member_count": 31,
+      "member_count": 32,
       "members": [
         "proven",
         "proven-servers",
@@ -51,7 +51,8 @@
         "tropical-resource-typing",
         "veridical-simulation-core",
         "verisimdb",
-        "vext"
+        "vext",
+        "mathesis"
       ]
     },
     {
@@ -123,7 +124,7 @@
         "git",
         "rsr"
       ],
-      "member_count": 38,
+      "member_count": 39,
       "members": [
         "reposystem",
         "grim-repo",
@@ -162,7 +163,8 @@
         "scaffoldia",
         "stateful-artefacts",
         "trope-checker",
-        "trope-particularity-workbench"
+        "trope-particularity-workbench",
+        "proven-cicd-and-workflows"
       ]
     },
     {
@@ -6153,6 +6155,43 @@
       "parent": "",
       "description": "A public library of agent skills, the tools that build and verify them from data, and the sealed experiments that show each skill works",
       "github": "metadatastician/ai-skills"
+    },
+    "proven-cicd-and-workflows": {
+      "name": "proven-cicd-and-workflows",
+      "uuid": "9fd47a50-a689-8483-9821-25d475761e6b",
+      "minted_in": "chora-registry",
+      "placements": [
+        {
+          "scheme": "clade-12",
+          "category": "rm",
+          "primary": true
+        },
+        {
+          "scheme": "clade-12",
+          "category": "gv",
+          "rank": 1
+        }
+      ],
+      "lineage": "standalone",
+      "parent": "",
+      "description": "The estate CI/CD suite: audit actions, reusable gates, the interim CI/gate profiles and the A3 check table",
+      "github": "hyperpolymath/proven-cicd-and-workflows"
+    },
+    "mathesis": {
+      "name": "mathesis",
+      "uuid": "15063691-b37a-869b-a4de-8e45f808c498",
+      "minted_in": "chora-registry",
+      "placements": [
+        {
+          "scheme": "clade-12",
+          "category": "fv",
+          "primary": true
+        }
+      ],
+      "lineage": "standalone",
+      "parent": "",
+      "description": "The maths section of the estate: an atlas of the mathematics in other repositories, theory no single system owns, and methods that apply mathematics to decisions",
+      "github": "hyperpolymath/mathesis"
     }
   }
 }
