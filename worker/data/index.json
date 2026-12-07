@@ -1,7 +1,7 @@
 {
-  "total_repos": 331,
+  "total_repos": 332,
   "total_clades": 12,
-  "generated": "2026-12-07T17:39:03Z",
+  "generated": "2026-12-07T17:47:52Z",
   "clades": [
     {
       "code": "fv",
@@ -19,7 +19,7 @@
         "verified",
         "proofs"
       ],
-      "member_count": 31,
+      "member_count": 32,
       "members": [
         "proven",
         "proven-servers",
@@ -51,7 +51,8 @@
         "tropical-resource-typing",
         "veridical-simulation-core",
         "verisimdb",
-        "vext"
+        "vext",
+        "mathesis"
       ]
     },
     {
@@ -6175,6 +6176,22 @@
       "parent": "",
       "description": "The estate CI/CD suite: audit actions, reusable gates, the interim CI/gate profiles and the A3 check table",
       "github": "hyperpolymath/proven-cicd-and-workflows"
+    },
+    "mathesis": {
+      "name": "mathesis",
+      "uuid": "15063691-b37a-869b-a4de-8e45f808c498",
+      "minted_in": "chora-registry",
+      "placements": [
+        {
+          "scheme": "clade-12",
+          "category": "fv",
+          "primary": true
+        }
+      ],
+      "lineage": "standalone",
+      "parent": "",
+      "description": "The maths section of the estate: an atlas of the mathematics in other repositories, theory no single system owns, and methods that apply mathematics to decisions",
+      "github": "hyperpolymath/mathesis"
     }
   }
 }
