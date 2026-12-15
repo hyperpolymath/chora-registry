@@ -8,13 +8,13 @@ Status: PROPOSAL. Nothing here places a repository. Scheme: `settings-class` (dr
 
 Evidence-only, no defaults. Read this session: registry row (owner, lineage, former/retired), GitHub search metadata (fork flag, archived, visibility, licence detected from the root LICENSE), and the named lists in standards `3-practice/LICENCE-POLICY.adoc` (Rules 2, 3, 5).
 
-*Not readable this session:* collaborators and outside contributors (the API refuses any repository not attached to the session with credentials, and attaching about 330 repositories for a read-only pass was not done), the fork parent, and each repo's chora deed IS / IS-NOT text. Sole-owner status therefore cannot be shown for any repo, so *no row is DECIDED*. The `candidate` column is the leading class the visible evidence points to; it is a prompt for the owner, not a placement.
+*Not readable this session:* collaborators and outside contributors, the fork parent and each deed IS / IS-NOT text (the API refuses repositories not attached with credentials). `scripts/export-settings-evidence.sh`, run by the owner, writes that evidence and `scripts/propose-settings-class.sh` reads it. Until then no row is DECIDED. The `candidate` column is the leading class the visible evidence points to; it is a prompt for the owner, not a placement.
 
 Rows with no flag evidence (not in the search index, or not readable) carry candidate `none`.
 
 == Findings the owner should rule on
 
-* *No class fits a solo Rule 5 game.* Registered and named by Rule 5: f117a-stealth-glider, f19-stealth-glider, sr71-blackglider, proof-of-work, megadog (all under catachresis-colloquium here). The six estate_class values have no solo-AGPL class, and sole-mpl would be wrong for them. Needs a new class or an explicit ruling. chronicles-of-slavia, 688-attack-hub, the-nash-equilibrium and road-skate are not registered here.
+* *Rule 5 games, ruled 2026-12-15:* the owner says f117a-stealth-glider, f19-stealth-glider, sr71-blackglider, proof-of-work and megadog are theirs alone, so they are placed sole-mpl (placement only; no LICENSE or SPDX edited). Their root LICENSE reads Mozilla Public License 2.0 in all five. Flag for the owner: LICENCE-POLICY Rule 5 lists f117a and f19 as already AGPL and the other three as MPL to flip, but f117a and f19 carry an MPL-2.0 LICENSE. chronicles-of-slavia, 688-attack-hub, the-nash-equilibrium and road-skate are not registered here.
 * *007* is not registered here; A1 applies and it was not read.
 * *Forks:* zero registered repos carry fork=true in the search index; the 68 unindexed rows could still be forks.
 
@@ -22,9 +22,9 @@ Rows with no flag evidence (not in the search index, or not readable) carry cand
 
 * candidate sole-mpl: 249
 * candidate third-party: 0
-* candidate none (no flag evidence, or no fitting class): 79
-* DECIDED: 0
-* UNDECIDED: 328
+* candidate none (no flag evidence, or no fitting class): 74
+* DECIDED by evidence: 0; placed by owner ruling (2026-12-15): 5
+* UNDECIDED: 323 (of 328 unplaced before the ruling)
 
 == Batch 1 (rows 1-40)
 
@@ -322,13 +322,8 @@ Rows with no flag evidence (not in the search index, or not readable) carry cand
 |metadatastician/ai-skills |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; owner=metadatastician |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
 |metadatastician/burble |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; former/retired path in registry; owner=metadatastician |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
 |metadatastician/standards |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; lineage=monorepo; former/retired path in registry; owner=metadatastician |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
-|catachresis-colloquium/f117a-stealth-glider |none (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; former/retired path in registry; owner=catachresis-colloquium |Rule 5 game: no estate_class value fits a solo AGPL game
-|catachresis-colloquium/f19-stealth-glider |none (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; former/retired path in registry; owner=catachresis-colloquium |Rule 5 game: no estate_class value fits a solo AGPL game
 |catachresis-colloquium/game-server-admin |none (candidate) |UNDECIDED |fork=false archived=false private=false licence=NOASSERTION; former/retired path in registry; owner=catachresis-colloquium |root LICENSE absent or not machine-readable
 |catachresis-colloquium/hotchocolabot |none (candidate) |UNDECIDED |fork=false archived=false private=false licence=NOASSERTION; former/retired path in registry; owner=catachresis-colloquium |root LICENSE absent or not machine-readable
-|catachresis-colloquium/megadog |none (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; former/retired path in registry; owner=catachresis-colloquium |Rule 5 game: no estate_class value fits a solo AGPL game
-|catachresis-colloquium/proof-of-work |none (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; former/retired path in registry; owner=catachresis-colloquium |Rule 5 game: no estate_class value fits a solo AGPL game
-|catachresis-colloquium/sr71-blackglider |none (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; former/retired path in registry; owner=catachresis-colloquium |Rule 5 game: no estate_class value fits a solo AGPL game
 |catachresis-colloquium/thejeffparadox |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable; former/retired path in registry; owner=catachresis-colloquium |fork flag, archived state and licence unreadable
 |hyperpolymath/a2ml-ecosystem |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
 |hyperpolymath/a2ml-estate-normalizer |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
@@ -353,6 +348,11 @@ Rows with no flag evidence (not in the search index, or not readable) carry cand
 |hyperpolymath/HOL |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
 |hyperpolymath/humor-ecosystem |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
 |hyperpolymath/idaptik-rescript13-staging |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/InvestigativeJournalist.jl |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/julia-the-viper |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/JuliaPackage-Reuse-Audit.jl |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/JuliaProfessionalRegistry |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/k9-showcase |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
 |===
 
 == Batch 8 (rows 281-320)
@@ -360,11 +360,6 @@ Rows with no flag evidence (not in the search index, or not readable) carry cand
 [cols="3,1,1,4,4",options="header"]
 |===
 |repo |proposed class |confidence |evidence |reason
-|hyperpolymath/InvestigativeJournalist.jl |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
-|hyperpolymath/julia-the-viper |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
-|hyperpolymath/JuliaPackage-Reuse-Audit.jl |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
-|hyperpolymath/JuliaProfessionalRegistry |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
-|hyperpolymath/k9-showcase |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
 |hyperpolymath/k9_ex |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
 |hyperpolymath/k9_gleam |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
 |hyperpolymath/Lithoglyph.jl |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
@@ -400,18 +395,18 @@ Rows with no flag evidence (not in the search index, or not readable) carry cand
 |hyperpolymath/tree-sitter-k9 |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
 |hyperpolymath/tropical-resource-typing |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
 |hyperpolymath/typell |none (candidate) |UNDECIDED |fork=false archived=false private=false licence=NOASSERTION |root LICENSE absent or not machine-readable
-|===
-
-== Batch 9 (rows 321-328)
-
-[cols="3,1,1,4,4",options="header"]
-|===
-|repo |proposed class |confidence |evidence |reason
 |hyperpolymath/ubicity |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
 |hyperpolymath/v-graphql |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
 |hyperpolymath/v-grpc |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
 |hyperpolymath/v-rest |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
 |hyperpolymath/v3-templater |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|===
+
+== Batch 9 (rows 321-323)
+
+[cols="3,1,1,4,4",options="header"]
+|===
+|repo |proposed class |confidence |evidence |reason
 |hyperpolymath/zerostep |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
 |metadatastician/groove-protocol |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable; owner=metadatastician |fork flag, archived state and licence unreadable
 |metadatastician/idaptik-ums |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable; owner=metadatastician |fork flag, archived state and licence unreadable
