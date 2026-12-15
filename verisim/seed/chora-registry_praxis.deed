@@ -135,6 +135,7 @@
         :description "Proof-of-work verification tooling"
         (lineage :type standalone)
         (placement :scheme clade-12 :category fv :primary #t)
+        (placement :scheme settings-class :category sole-mpl :primary #t)
         (former :generation 1 :path "hyperpolymath/proof-of-work" :until "2026-11-10")
         (retired :path "catachresis-colloquium/proof-of-work" :until "2026-11-12"))
 
@@ -151,6 +152,7 @@
         :description "Formally-verified Conway's Game of Life engine (Idris2 constitution; 512/512 rules, 65,536 worlds vs oracle). Third Stealth Glider investigation."
         (lineage :type standalone)
         (placement :scheme clade-12 :category fv :primary #t)
+        (placement :scheme settings-class :category sole-mpl :primary #t)
         (former :generation 1 :path "metadatastician/sr71-blackglider" :until "2026-11-10")
         (retired :path "catachresis-colloquium/sr71-blackglider" :until "2026-11-12"))
 
@@ -999,6 +1001,7 @@
         :description "Operation Nightstep — a stealth puzzle on a live Conway's Game of Life field (B3/S23). First Stealth Glider investigation."
         (lineage :type standalone)
         (placement :scheme clade-12 :category gm :primary #t)
+        (placement :scheme settings-class :category sole-mpl :primary #t)
         (former :generation 1 :path "metadatastician/f19-stealth-glider" :until "2026-11-10")
         (retired :path "catachresis-colloquium/f19-stealth-glider" :until "2026-11-12"))
 
@@ -1007,6 +1010,7 @@
         :description "Operation Nightglass — stealth puzzle on a live Game of Life field where cover moves; vendors the f19 kernel. Second Stealth Glider investigation."
         (lineage :type standalone)
         (placement :scheme clade-12 :category gm :primary #t)
+        (placement :scheme settings-class :category sole-mpl :primary #t)
         (former :generation 1 :path "metadatastician/f117a-stealth-glider" :until "2026-11-10")
         (retired :path "catachresis-colloquium/f117a-stealth-glider" :until "2026-11-12"))
 
@@ -1450,6 +1454,7 @@
         :description "Large-scale repo management"
         (lineage :type standalone)
         (placement :scheme clade-12 :category rm :primary #t)
+        (placement :scheme settings-class :category sole-mpl :primary #t)
         (former :generation 1 :path "hyperpolymath/megadog" :until "2026-11-10")
         (retired :path "catachresis-colloquium/megadog" :until "2026-11-12"))
 
