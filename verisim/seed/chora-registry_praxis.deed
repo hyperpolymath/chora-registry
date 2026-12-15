@@ -49,6 +49,23 @@
     (category :id gm :name "Games & Interactive")
     (category :id sc :name "Security"))
 
+;; The settings class each repo's GitHub settings are layered by (standards
+;; docs/settings/PROPERTIES-AND-ORG-RULESETS.adoc; owner ruling O-13 of
+;; 2026-12-15). strict, not judgement: the classes come from standards
+;; 3-practice/LICENCE-POLICY.adoc, and a placement that "will kind of do" would
+;; apply the wrong settings. single: one class per repo. The category ids are
+;; the allowed values of the estate_class custom property (standards
+;; config/settings/properties/schema.json) and must stay equal to them.
+;; A repo with no placement here is UNCLASSIFIED, and the settings applier
+;; holds it: nothing is written until it is placed.
+  (scheme :id settings-class :kind strict :membership single :link see-also
+    (category :id sole-mpl      :name "Sole owner, MPL-2.0 (LICENCE-POLICY Rule 1)")
+    (category :id shared-joshua :name "Shared with Joshua (Rule 3): his scheme")
+    (category :id palimpsest    :name "Palimpsest register (Rule 2)")
+    (category :id collaborative :name "Working with others")
+    (category :id third-party   :name "Third-party or fork: never normalised")
+    (category :id out-of-scope  :name "Out of scope (007): never touched"))
+
 
   ;; ============================================================================
   ;; fv — Formal Verification & Proofs
@@ -297,14 +314,16 @@
         :uuid #uuid"5a0be662-f3a0-861c-85e7-8896d839fe1c" :minted-in gv-clade-index
         :description "PMPL-1.0 license text, exhibits, governance model, Rust tooling"
         (lineage :type standalone)
-        (placement :scheme clade-12 :category gv :primary #t))
+        (placement :scheme clade-12 :category gv :primary #t)
+        (placement :scheme settings-class :category palimpsest :primary #t))
 
   (repo :name "palimpsest-plasma" :owner "hyperpolymath"
         :uuid #uuid"a0e516da-44b7-81e7-897f-360126c01f2b" :minted-in gv-clade-index
         :description "Governance automation engine — OCaml policy AST"
         (lineage :type standalone)
         (placement :scheme clade-12 :category gv :primary #t)
-        (placement :scheme clade-12 :category rm :rank 1))
+        (placement :scheme clade-12 :category rm :rank 1)
+        (placement :scheme settings-class :category palimpsest :primary #t))
 
   (repo :name "standards" :owner "metadatastician"
         :uuid #uuid"b32d6be4-73ba-873e-9d61-e57f43c75cd1" :minted-in gv-clade-index
@@ -929,7 +948,8 @@
         :uuid #uuid"7549f5e0-c5c6-8039-9f4f-b6db66f955e5" :minted-in gv-clade-index
         :description "Main game — asymmetric co-op, Jessica + Q, escape rooms"
         (lineage :type monorepo)
-        (placement :scheme clade-12 :category gm :primary #t))
+        (placement :scheme clade-12 :category gm :primary #t)
+        (placement :scheme settings-class :category shared-joshua :primary #t))
 
   (repo :name "idaptik-rescript13-staging" :owner "hyperpolymath"
         :uuid #uuid"4a1569f2-6d1b-86b7-bf4d-d17a7f5377f5" :minted-in gv-clade-index
@@ -1582,6 +1602,7 @@
         :description "Airborne Submarine Squadron was originally iintended as a modern resurrection of the classic Sopwith‑era arcade — except your aircraft is also a submarine can e"
         (lineage :type standalone)
         (placement :scheme clade-12 :category ax :primary #t)
+        (placement :scheme settings-class :category shared-joshua :primary #t)
         (former :generation 1 :path "hyperpolymath/airborne-submarine-squadron" :until "2026-11-10")
         (retired :path "catachresis-colloquium/airborne-submarine-squadron" :until "2026-11-12"))
 
