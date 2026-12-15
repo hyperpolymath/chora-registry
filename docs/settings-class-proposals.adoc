@@ -1,0 +1,418 @@
+// SPDX-License-Identifier: CC-BY-SA-4.0
+= settings-class proposals (evidence-only, for owner confirmation)
+:toc:
+
+Status: PROPOSAL. Nothing here places a repository. Scheme: `settings-class` (draft #136).
+
+== Method and its limit
+
+Evidence-only, no defaults. Read this session: registry row (owner, lineage, former/retired), GitHub search metadata (fork flag, archived, visibility, licence detected from the root LICENSE), and the named lists in standards `3-practice/LICENCE-POLICY.adoc` (Rules 2, 3, 5).
+
+*Not readable this session:* collaborators and outside contributors (the API refuses any repository not attached to the session with credentials, and attaching about 330 repositories for a read-only pass was not done), the fork parent, and each repo's chora deed IS / IS-NOT text. Sole-owner status therefore cannot be shown for any repo, so *no row is DECIDED*. The `candidate` column is the leading class the visible evidence points to; it is a prompt for the owner, not a placement.
+
+Rows with no flag evidence (not in the search index, or not readable) carry candidate `none`.
+
+== Findings the owner should rule on
+
+* *No class fits a solo Rule 5 game.* Registered and named by Rule 5: f117a-stealth-glider, f19-stealth-glider, sr71-blackglider, proof-of-work, megadog (all under catachresis-colloquium here). The six estate_class values have no solo-AGPL class, and sole-mpl would be wrong for them. Needs a new class or an explicit ruling. chronicles-of-slavia, 688-attack-hub, the-nash-equilibrium and road-skate are not registered here.
+* *007* is not registered here; A1 applies and it was not read.
+* *Forks:* zero registered repos carry fork=true in the search index; the 68 unindexed rows could still be forks.
+
+== Counts
+
+* candidate sole-mpl: 249
+* candidate third-party: 0
+* candidate none (no flag evidence, or no fitting class): 79
+* DECIDED: 0
+* UNDECIDED: 328
+
+== Batch 1 (rows 1-40)
+
+[cols="3,1,1,4,4",options="header"]
+|===
+|repo |proposed class |confidence |evidence |reason
+|catachresis-colloquium/befunge93-vault-cracker |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; former/retired path in registry; owner=catachresis-colloquium |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|catachresis-colloquium/blue-screen-of-app |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; former/retired path in registry; owner=catachresis-colloquium |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|catachresis-colloquium/enterglide-ncc-137-k |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; former/retired path in registry; owner=catachresis-colloquium |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|catachresis-colloquium/planer-1 |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; former/retired path in registry; owner=catachresis-colloquium |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|catachresis-colloquium/pow-the-game |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; former/retired path in registry; owner=catachresis-colloquium |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|catachresis-colloquium/stealth-glider-ecosystem |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; former/retired path in registry; owner=catachresis-colloquium |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|catachresis-colloquium/tardis-rule-disruption |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; former/retired path in registry; owner=catachresis-colloquium |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|catachresis-colloquium/x15-rocket-glider |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; former/retired path in registry; owner=catachresis-colloquium |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/.git-private-farm |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=true licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/.github |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/absolute-zero |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/academic-workflow-suite |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/AcceleratorGate.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/accessibility-everywhere |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/achievements-lab |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=true licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/action-trust-layers |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/aerie |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/affinescript |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; lineage=satellite |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/aggregate-library |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/ambientops |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; lineage=monorepo |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/anamnesis |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/anvomidav |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; lineage=monorepo-child |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/arghda-core |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/asdf-tool-plugins |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; lineage=monorepo |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/aspasia |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/Axiology.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/Axiom.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/bebop-ffi |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/betlang |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/bgp-backbone-lab |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/bitfuckit |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/blocky-writer |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/blog-drafts |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=true licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/bofig |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/boinc-boinc |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/boj-server |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/BowtieRisk.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/branch-newspaper |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/bunsenite |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/casket-ssg |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|===
+
+== Batch 2 (rows 41-80)
+
+[cols="3,1,1,4,4",options="header"]
+|===
+|repo |proposed class |confidence |evidence |reason
+|hyperpolymath/Causals.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/checky-monkey |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/chimichanga |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/chora-registry |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; former/retired path in registry |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/choreographic-types |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/civic-connect |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/Cladistics.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/claude-gecko-browser-extension |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/claude-integrations |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/claude-memory |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=true licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/Cliodynamics.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/Cliometrics.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/cloud-sync-tuner |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/cloudflare-dns-terraform |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/cloudguard-cli |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/cloudguard-server |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/conative-gating |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/conflow |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/contractiles |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/contractiles-a2-lab |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=true licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/coord-tui |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/coq-jr |sole-mpl (candidate) |UNDECIDED |fork=false archived=true private=true licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/cyo |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/ddraig-ssg |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/defiant |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/developer-ecosystem |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; lineage=monorepo |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/dictask |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/dicti0nary-attack |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/docmatrix |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/docudactyl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/dotfiles |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=true licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/dotmatrix-fileprinter |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/double-track-browser |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/echidna |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/echidnabot |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/EchoTypes.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/eclexia |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/empty-linter |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/ensaid-spec |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/ephapax |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|===
+
+== Batch 3 (rows 81-120)
+
+[cols="3,1,1,4,4",options="header"]
+|===
+|repo |proposed class |confidence |evidence |reason
+|hyperpolymath/epistemic-types |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/error-lang |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/excel-economic-numbers-tool |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/Exnovation.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/explicit-trust-plane |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/feedback-o-tron |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/ffmpeg-ffi |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/filesoup |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; lineage=monorepo |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/fireflag |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/FirmwareAudit.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/flat-mate |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/flatracoon |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/formatrix-docs |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/frayed-knot-toolkit |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=true licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/git-reticulator |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/git-scripts |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/git-seo |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=true licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/gitbot-fleet |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/glyphbase |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/gnpl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/gsbot |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/HackenbushGames.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/haec |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/HardwareResilience.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/hesiod-dns-map |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/heterogenous-mobile-computing |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/homebrew-tap |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/hpm-crypto-rsr |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/hpm-github-api-rsr |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/hpm-http-client-rsr |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/hpm-json-rsr |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/http-capability-gateway |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/hybrid-automation-router |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/hypatia |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/hyperpolymath |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/hyperpolymath-sovereign-registry |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=true licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/hyperpolymath.github.io |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/Hyperpolymath.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/i-human |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/im-docs |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|===
+
+== Batch 4 (rows 121-160)
+
+[cols="3,1,1,4,4",options="header"]
+|===
+|repo |proposed class |confidence |evidence |reason
+|hyperpolymath/infrastructure-automation |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/intsoc-transactor |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/invariant-path |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/ipfs-overlay |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/ipv6-only |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/ipv6-site-enforcer |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/ipv6-tools |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/januskey |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/julia-ecosystem |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/JuliaKids.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/k9-ecosystem |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/kaldor-iiot |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/kea |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/KnotTheory.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/laminar |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/laniakea |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/launch-scaffolder |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/lcb-website |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=true licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/lfs-shared |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=true licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/live-files |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/LowLevel.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/maa-framework |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/MacroPower.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/manifesto |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/me-dialect |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/metadata-grammar |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/misinformation-defence-platform |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/modshells |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/my-lang |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/network-ambulance |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/network-dashboard |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/neural-foundations |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/neurophone |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/nexia-list |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/nextgen-databases |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; lineage=monorepo |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/nextgen-language-evangeliser |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/nextgen-languages |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; lineage=monorepo |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/nickel-augmentation |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; lineage=monorepo |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/no-nonsense-nntps |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/oblibeny |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|===
+
+== Batch 5 (rows 161-200)
+
+[cols="3,1,1,4,4",options="header"]
+|===
+|repo |proposed class |confidence |evidence |reason
+|hyperpolymath/ochrance |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/ochrance-framework |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/odds-and-sods-package-manager |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/oikos-economics-accounting-dsl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/oikosbot |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/panll |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/panoply |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/patallm-gallery |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; lineage=monorepo |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/php-aegis |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/phronesis |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/pimcore-fortress |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/poly-k8s-mcp |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/poly-observability-mcp |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=true licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/polyglot-formalisms-elixir |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/polyglot-formalisms-gleam |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/polyglot-i18n |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/PolyglotFormalisms.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/polysafe-gitfixer |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/polystack |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=true licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/PostDisciplinary.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/PRComms.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/preference-injector |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/presswerk |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/project-wharf |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/protocol-squisher |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/proven |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/proven-cicd-and-workflows |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; former/retired path in registry |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/proven-servers |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/proven-tests-and-benches |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/quandledb |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/QuantumCircuit.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/qubes-sdp |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/raze-tui |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/reasonably-good-token-vault |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/recon-silly-ation |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/refugia |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/reposystem |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; lineage=monorepo |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/resource-record-fluctuator |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/rpa-elysium |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/rrecord-verity |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|===
+
+== Batch 6 (rows 201-240)
+
+[cols="3,1,1,4,4",options="header"]
+|===
+|repo |proposed class |confidence |evidence |reason
+|hyperpolymath/rsr-template-repo |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/sanctify-php |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/scaffoldia |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/scripts |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/sdp-hkdf-deployment |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/seamstress |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/session-sentinel |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/ShellIntegration.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/SiliconCore.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/Skein.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/SMTLib.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/social-media-polygraph |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/social-media-tools |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; lineage=monorepo |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/SoftwareSovereign.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/squisher-corpus |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=true licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/stateful-artefacts |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/supernorma |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/tangle |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/technical-notes |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/the-metadatastician |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/thunderbird-template-reloaded |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/tree-navigator |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/trope-checker |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/trope-particularity-workbench |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/twingate-helm-deploy |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/unified-dataset-vocab |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/universal-chat-extractor |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/universal-extension-format |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/universal-language-server-plugin |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/universal-project-manager |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/valence-shell |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/vcs-ircd |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/veridical-simulation-core |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/verisimdb |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/verisimdb-data |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/vex-tools |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=true licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/vexometer |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/vext |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/ViableSystems.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/volumod |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|===
+
+== Batch 7 (rows 241-280)
+
+[cols="3,1,1,4,4",options="header"]
+|===
+|repo |proposed class |confidence |evidence |reason
+|hyperpolymath/voyage-enterprise-decision-system |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/wokelang |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; lineage=monorepo-child |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/wordpress-tools |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/ZeroProb.jl |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/zerotier-k8s-link |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|hyperpolymath/zotero-tools |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0 |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|metadatastician/ai-skills |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; owner=metadatastician |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|metadatastician/burble |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; former/retired path in registry; owner=metadatastician |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|metadatastician/standards |sole-mpl (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; lineage=monorepo; former/retired path in registry; owner=metadatastician |MPL root LICENSE, non-fork; sole-owner evidence (collaborators) unreadable
+|catachresis-colloquium/f117a-stealth-glider |none (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; former/retired path in registry; owner=catachresis-colloquium |Rule 5 game: no estate_class value fits a solo AGPL game
+|catachresis-colloquium/f19-stealth-glider |none (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; former/retired path in registry; owner=catachresis-colloquium |Rule 5 game: no estate_class value fits a solo AGPL game
+|catachresis-colloquium/game-server-admin |none (candidate) |UNDECIDED |fork=false archived=false private=false licence=NOASSERTION; former/retired path in registry; owner=catachresis-colloquium |root LICENSE absent or not machine-readable
+|catachresis-colloquium/hotchocolabot |none (candidate) |UNDECIDED |fork=false archived=false private=false licence=NOASSERTION; former/retired path in registry; owner=catachresis-colloquium |root LICENSE absent or not machine-readable
+|catachresis-colloquium/megadog |none (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; former/retired path in registry; owner=catachresis-colloquium |Rule 5 game: no estate_class value fits a solo AGPL game
+|catachresis-colloquium/proof-of-work |none (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; former/retired path in registry; owner=catachresis-colloquium |Rule 5 game: no estate_class value fits a solo AGPL game
+|catachresis-colloquium/sr71-blackglider |none (candidate) |UNDECIDED |fork=false archived=false private=false licence=MPL-2.0; former/retired path in registry; owner=catachresis-colloquium |Rule 5 game: no estate_class value fits a solo AGPL game
+|catachresis-colloquium/thejeffparadox |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable; former/retired path in registry; owner=catachresis-colloquium |fork flag, archived state and licence unreadable
+|hyperpolymath/a2ml-ecosystem |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/a2ml-estate-normalizer |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/a2ml-showcase |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/a2ml_ex |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/a2ml_gleam |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/amethe |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/avow-protocol |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/awesome-nickel |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/bag-of-actions |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/boj-server-cartridges |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/boj-server-gemini |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/candy-crash |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/cccp |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/echo-types |none (candidate) |UNDECIDED |fork=false archived=false private=false licence=NOASSERTION |root LICENSE absent or not machine-readable
+|hyperpolymath/elixir-mcp-server |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/format-registrations |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/games & trivia |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable; lineage=monorepo |fork flag, archived state and licence unreadable
+|hyperpolymath/grim-repo |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/groove-browser-harness |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/guix-channel |none (candidate) |UNDECIDED |fork=false archived=false private=false licence=none |root LICENSE absent or not machine-readable
+|hyperpolymath/HOL |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/humor-ecosystem |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/idaptik-rescript13-staging |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|===
+
+== Batch 8 (rows 281-320)
+
+[cols="3,1,1,4,4",options="header"]
+|===
+|repo |proposed class |confidence |evidence |reason
+|hyperpolymath/InvestigativeJournalist.jl |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/julia-the-viper |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/JuliaPackage-Reuse-Audit.jl |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/JuliaProfessionalRegistry |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/k9-showcase |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/k9_ex |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/k9_gleam |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/Lithoglyph.jl |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/lithoglyphdb |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/mathesis |none (candidate) |UNDECIDED |fork=false archived=false private=false licence=NOASSERTION |root LICENSE absent or not machine-readable
+|hyperpolymath/mcp-servers |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/MinixSDK.jl |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/mtpc-template-repo |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/nafa-app |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/pandoc-a2ml |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/panic-attacker |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/phantom-metal-taste |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/ProvenCrypto.jl |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/rescript |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/rescript-dom-mounter |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/rescript-ecosystem |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/rescript-tea |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/rescript-vite |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/robodog-ecm |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/robot-vacuum-cleaner |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/rsr-julia-library-template-repo |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/safe-brute-force |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/scm2a2ml |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/snapcreate |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/ssg-collection |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/stapeln |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/statistease |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/svalinn |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/tentacles-agentic-syllabus |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/tma-mark2 |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/TradeUnionist.jl |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/tree-sitter-a2ml |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/tree-sitter-k9 |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/tropical-resource-typing |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/typell |none (candidate) |UNDECIDED |fork=false archived=false private=false licence=NOASSERTION |root LICENSE absent or not machine-readable
+|===
+
+== Batch 9 (rows 321-328)
+
+[cols="3,1,1,4,4",options="header"]
+|===
+|repo |proposed class |confidence |evidence |reason
+|hyperpolymath/ubicity |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
+|hyperpolymath/v-graphql |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/v-grpc |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/v-rest |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/v3-templater |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|hyperpolymath/zerostep |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
+|metadatastician/groove-protocol |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable; owner=metadatastician |fork flag, archived state and licence unreadable
+|metadatastician/idaptik-ums |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable; owner=metadatastician |fork flag, archived state and licence unreadable
+|===
