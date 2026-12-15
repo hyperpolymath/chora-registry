@@ -412,7 +412,14 @@
         :uuid #uuid"cc821198-ea1a-814c-bd3d-c195b77dfc86" :minted-in gv-clade-index
         :description "Personal knowledge management — ReScript TEA + Tauri 2.0"
         (lineage :type standalone)
-        (placement :scheme clade-12 :category ap :primary #t))
+        (placement :scheme clade-12 :category ap :primary #t)
+        ;; settings-class sole-mpl: owner-picked settings canary (2026-12-15).
+        ;; Evidence at 26e7175 (2026-12-06): LICENSE is the MPL-2.0 text;
+        ;; SPDX headers are MPL-2.0 (124) and CC-BY-SA-4.0 (20, prose);
+        ;; lineage standalone; MAINTAINERS lists the owner alone; no other
+        ;; named human contributor (non-owner authors are bots, Claude and
+        ;; placeholder identities "Test", "Your Name", stage5-land).
+        (placement :scheme settings-class :category sole-mpl :primary #t))
 
   (repo :name "boj-server" :owner "hyperpolymath"
         :uuid #uuid"6c7f9305-2a47-8f96-a1ed-bd0940e4d4e6" :minted-in gv-clade-index
