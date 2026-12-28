@@ -41,8 +41,6 @@ awk -F'\t' '{
     if ($8 != "" && match($8, /"[^"@]*@/)) path = substr($8, RSTART + 1, RLENGTH - 2)
     # The path reaches a double-quoted shell command below, so refuse
     # anything that could leave the quotes or expand: " $ ` and backslash.
-    # (A stricter owner/name check would reject the existing entry
-    # "games & trivia", which is a seed problem of its own.)
     if (path !~ /^[^\/"$`\\]+\/[^\/"$`\\]+$/) {
         printf "export-json: %s: birth path \"%s\" is not a safe owner/name\n", $1, path > "/dev/stderr"
         exit 1
@@ -61,7 +59,7 @@ NR > 1 { printf ",\n" }
 {
     name = $1; primary = $2; secondary = $3; lineage = $4; parent = $5; desc = $6
     owner = ($7 != "" ? $7 : "hyperpolymath")
-    birth = $10; uuid = $11; domain = $12
+    status = $10; birth = $11; uuid = $12; domain = $13
     # The seed reader decodes deed string escapes, so escape for JSON here:
     # backslash first, then the double quote.
     gsub(/\\/, "\\\\", desc)
@@ -87,7 +85,11 @@ NR > 1 { printf ",\n" }
     }
     # NB: no separate "owner" key. The github field already carries it as
     # "owner/name".
-    printf "  {\"name\":\"%s\",\"uuid\":\"%s\",\"minted_in\":\"%s\",\"placements\":[%s],\"lineage\":\"%s\",\"parent\":\"%s\",\"description\":\"%s\",\"github\":\"%s/%s\"}", name, uuid, domain, placements, lineage, parent, desc, owner, name
+    # status is served only when the seed sets it. "gone" means no repository
+    # is at this path, and consumers skip the entry. Its id stays registered
+    # (ADR 0008: never removed), so it is never minted again.
+    st = (status != "" ? sprintf(",\"status\":\"%s\"", status) : "")
+    printf "  {\"name\":\"%s\",\"uuid\":\"%s\",\"minted_in\":\"%s\",\"placements\":[%s],\"lineage\":\"%s\",\"parent\":\"%s\",\"description\":\"%s\",\"github\":\"%s/%s\"%s}", name, uuid, domain, placements, lineage, parent, desc, owner, name, st
 }
 END { if (failed) exit 1; printf "\n]\n" }
 ' > "$OUT/repos.json"; then

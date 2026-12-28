@@ -260,4 +260,26 @@ GV_BASE_REPOS_JSON="$work/base-repos.json" bash "$work/repo/scripts/check-regist
   || { echo "FAIL: [rename] gate refused a renamed repo that kept its id"; exit 1; }
 echo "ok: [rename] a repo renamed since the base, with its id unchanged, passes"
 
-echo "check-registry-test: PASS (baseline, path reuse, birth id and an unchanged base pass; 19 planted failures fire; a chora-registry mint, string escapes and a rename pass)"
+# 25. :status takes only a known value.
+fresh
+sed -i 's|^\(  (repo :name "games & trivia" :owner "hyperpolymath"\) :status gone$|\1 :status mislaid|' "$SEED"
+expect_fail "unknown :status" ":status mislaid is not one of gone"
+
+# 26. :status written off the (repo :name … line: the seed still parses and
+#     the export serves it, but the line-based readers would not see it.
+fresh
+sed -i 's|^\(  (repo :name "games & trivia" :owner "hyperpolymath"\) :status gone$|\1|' "$SEED"
+sed -i 's|^\(        :description "Monorepo — phantom-metal-taste.*"\)$|\1 :status gone|' "$SEED"
+regen
+expect_fail ":status off its line" ":status gone differs between seed"
+
+# 27. A gone entry is never proposed for placement: propose-settings-class.sh
+#     drops it even when the evidence file lists it.
+fresh
+printf '%s\n' '{"repo":"hyperpolymath/games & trivia","fork":null}' '{"repo":"hyperpolymath/zz-planted-live","fork":null}' > "$work/evidence.jsonl"
+proposed=$(cd "$work/repo" && bash scripts/propose-settings-class.sh "$work/evidence.jsonl" 2>/dev/null)
+grep -q 'zz-planted-live' <<<"$proposed" || { echo "FAIL: [gone skipped] the control row is missing:"; echo "$proposed"; exit 1; }
+! grep -q 'games & trivia' <<<"$proposed" || { echo "FAIL: [gone skipped] a :status gone entry was proposed:"; echo "$proposed"; exit 1; }
+echo "ok: [gone skipped] a :status gone entry is not proposed for placement"
+
+echo "check-registry-test: PASS (baseline, path reuse, birth id and an unchanged base pass; 21 planted failures fire; a chora-registry mint, string escapes, a rename and a skipped gone entry pass)"

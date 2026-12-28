@@ -24,6 +24,12 @@ https://semver.org/spec/v2.0.0.html[Semantic Versioning].
 
 ==== Added
 
+* *`:status gone`* in the seed, served as `"status": "gone"` (owner,
+  2026-12-28). It marks an entry with no repository at its path. The entry
+  and its id stay (ADR 0008: never removed), and the settings-class scripts
+  skip it. First use: `hyperpolymath/games & trivia`. The gate checks that
+  `:status` sits on the `(repo :name …` line, where line-based readers look.
+
 * *`uuid_v8` on every registry entry* (standards ADR-008, owner ruling
   D320): the profile C UUIDv8 of `github.com/<owner>/<repo>` in the
   `gv-clade-index` domain. A deed writes it as

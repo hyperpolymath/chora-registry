@@ -22,7 +22,9 @@ set -euo pipefail
 EVID="${1:?usage: $0 settings-evidence.jsonl}"
 SEED="${SEED:-verisim/seed/chora-registry_praxis.deed}"
 export OWNER_LOGINS="${OWNER_LOGINS:-hyperpolymath}" JOSHUA_LOGINS="${JOSHUA_LOGINS:-}"
-awk '/^  \(repo :name /{n=$0; sub(/^.*:name "/,"",n); sub(/".*/,"",n); o=$0; sub(/^.*:owner "/,"",o); sub(/".*/,"",o); cur=o"/"n; next}
+# A placed repo, or an entry with :status gone (no repository, nothing to
+# propose), counts as done.
+awk '/^  \(repo :name /{n=$0; sub(/^.*:name "/,"",n); sub(/".*/,"",n); o=$0; sub(/^.*:owner "/,"",o); sub(/".*/,"",o); cur=o"/"n; if (/:status gone/) print cur; next}
      /scheme settings-class/{print cur}' "$SEED" | LC_ALL=C sort -u > "${TMPDIR:-/tmp}/placed.$$"
 trap 'rm -f "${TMPDIR:-/tmp}/placed.$$"' EXIT
 jq -r --rawfile placed "${TMPDIR:-/tmp}/placed.$$" '

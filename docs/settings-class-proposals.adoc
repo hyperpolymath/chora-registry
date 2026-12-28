@@ -22,9 +22,10 @@ Rows with no flag evidence (not in the search index, or not readable) carry cand
 
 * candidate sole-mpl: 249
 * candidate third-party: 0
-* candidate none (no flag evidence, or no fitting class): 74
+* candidate none (no flag evidence, or no fitting class): 73
 * DECIDED by evidence: 0; placed by owner ruling (2026-12-15): 5
-* UNDECIDED: 323 (of 328 unplaced before the ruling)
+* UNDECIDED: 322 (of 328 unplaced before the ruling)
+* gone, nothing to place (owner, 2026-12-28): 1
 
 == Batch 1 (rows 1-40)
 
@@ -341,7 +342,7 @@ Rows with no flag evidence (not in the search index, or not readable) carry cand
 |hyperpolymath/echo-types |none (candidate) |UNDECIDED |fork=false archived=false private=false licence=NOASSERTION |root LICENSE absent or not machine-readable
 |hyperpolymath/elixir-mcp-server |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
 |hyperpolymath/format-registrations |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
-|hyperpolymath/games & trivia |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable; lineage=monorepo |fork flag, archived state and licence unreadable
+|hyperpolymath/games & trivia |- |GONE |`:status gone` in the seed (owner, 2026-12-28): no repository at this path |nothing to place
 |hyperpolymath/grim-repo |none (candidate) |UNDECIDED |not in search index; anonymous git: public-readable |fork flag, archived state and licence unreadable
 |hyperpolymath/groove-browser-harness |none (candidate) |UNDECIDED |not in search index; anonymous git: unreadable |fork flag, archived state and licence unreadable
 |hyperpolymath/guix-channel |none (candidate) |UNDECIDED |fork=false archived=false private=false licence=none |root LICENSE absent or not machine-readable

@@ -7,7 +7,7 @@
 // (standards' 1-formats/deed/tools/deed_lint.js) in DEED_LINT_JS.
 //
 //   bun parse-repos.js SEED            TSV, one row per repo, in seed order:
-//     name primary secondary lineage parent description owner former retired
+//     name primary secondary lineage parent description owner former retired status
 //   bun parse-repos.js SEED --ids      name uuid minted-in
 //   bun parse-repos.js SEED --total    the declared :total-repos
 //   bun parse-repos.js SEED --categories   code name, for scheme clade-12
@@ -15,7 +15,8 @@
 // The default rows keep the column contract of the A2ML parser this replaces,
 // so sync/export-json.sh is unchanged: secondary is a bracketed list such as
 // ["sc", "rm"], and former and retired are bracketed lists of
-// "owner/name@YYYY-MM-DD" (former oldest first) or empty.
+// "owner/name@YYYY-MM-DD" (former oldest first) or empty. status, added after
+// those, is the value of :status (empty for a live repository).
 //
 // The seed is checked as it is read, and any departure stops the read: the
 // file must lint as a deed; each (repo …) carries exactly the members below;
@@ -71,6 +72,9 @@ const DATE = /^\d{4}-\d{2}-\d{2}$/;
 // added for affinescript (owner ruling 2026-11-19).
 const LINEAGE = new Set(["standalone", "monorepo", "monorepo-child", "inflated", "deflated", "hub", "satellite"]);
 const DOMAINS = new Set(["gv-clade-index", "chora-registry"]);
+// :status values. Only "gone" so far: the path holds no repository, and never did
+// or no longer does. The entry is kept (ADR 0008) and consumers skip it.
+const STATUS = new Set(["gone"]);
 
 const [top, clauses] = members(items, "seed",
   ["schema-version", "canonical-name", "beholding-chora", "created", "total-repos"],
@@ -119,7 +123,7 @@ const out = [];
 for (const [name, body] of clauses) {
   if (name !== "repo") continue;
   const [f, cs] = members(body, "repo",
-    ["name", "owner", "uuid", "minted-in", "description"],
+    ["name", "owner", "uuid", "minted-in", "description", "status"],
     ["lineage", "placement", "former", "retired"]);
   const rn = want(f, "name", "string", "repo");
   const at = `repo ${rn}`;
@@ -127,12 +131,16 @@ for (const [name, body] of clauses) {
   names.add(rn);
   const owner = want(f, "owner", "string", at);
   // As export-json.sh: refuse what could leave a shell quote or expand.
-  // ("games & trivia" is a seed problem of its own, kept as it is.)
   if (!/^[^/"$`\\]+$/.test(owner) || !/^[^/"$`\\]+$/.test(rn)) die(`${at}: ${owner}/${rn} is not a safe owner/name`);
   const uuid = want(f, "uuid", "uuid", at);
   const domain = want(f, "minted-in", "symbol", at);
   if (!DOMAINS.has(domain)) die(`${at}: :minted-in ${domain} is not gv-clade-index or chora-registry`);
   const desc = want(f, "description", "string", at);
+  // :status gone: no repository exists at this path. The entry stays, with
+  // its id, so the id is never minted again (ADR 0008: never removed). It is
+  // absent for a live repository.
+  const status = want(f, "status", "symbol", at, false) ?? "";
+  if (status !== "" && !STATUS.has(status)) die(`${at}: :status ${status} is not one of ${[...STATUS].join(", ")}`);
 
   const lin = cs.filter(([n]) => n === "lineage");
   if (lin.length !== 1) die(`${at}: needs exactly one (lineage …)`);
@@ -187,7 +195,7 @@ for (const [name, body] of clauses) {
   if (mode === "--ids") out.push([rn, uuid, domain].join("\t"));
   else out.push([rn, primary, list(ranked.map(([, c]) => c)), ltype, parent, desc, owner,
     former.length ? list(former.map(([, e]) => e)) : "",
-    retired.length ? list(retired) : ""].join("\t"));
+    retired.length ? list(retired) : "", status].join("\t"));
 }
 if (mode !== "--ids" && mode !== "--rows") die(`unknown mode ${mode}`);
 if (out.length) console.log(out.join("\n"));
