@@ -855,6 +855,10 @@ components:
               lineage: { $ref: '#/components/schemas/RepoLineage' }
               github_url: { type: string, format: uri }
               portal_url: { type: string, format: uri }
+              status:
+                type: string
+                enum: [gone]
+                description: "Absent for a live repository. `gone`: no repository exists at `github_url`; skip it."
         relationships:
           type: array
           description: Inferred links between the returned rows (e.g. shared clade)

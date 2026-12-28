@@ -301,6 +301,8 @@ async function route(request, env, log, requestId) {
           lineage: r.lineage,
           github_url: `https://github.com/${r.github}`,
           portal_url: `https://hyperpolymath.github.io/#/project/${r.name}`,
+          // Served only when set: "gone" means no repository is at github_url.
+          ...(r.status ? { status: r.status } : {}),
         })),
         relationships,
         total_matches: results.length,
