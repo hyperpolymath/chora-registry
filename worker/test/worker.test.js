@@ -196,7 +196,8 @@ describe('search & llm', () => {
       expect(hit.status).toBe('gone');
     }
     const { body } = await call('/v1/llm?q=proof');
-    for (const r of body.results) if (!INDEX.by_name[r.repo].status) expect(r).not.toHaveProperty('status');
+    for (const r of body.results)
+      if (!INDEX.by_name[r.repo].status) expect(r).not.toHaveProperty('status');
   });
 });
 
