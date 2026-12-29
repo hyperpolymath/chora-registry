@@ -24,7 +24,9 @@ command -v gh >/dev/null && command -v jq >/dev/null || { echo "needs gh and jq"
 get() { gh api -X GET "$@" 2>/dev/null; }
 
 list_repos() {
-  sed -n 's/^ *(repo :name "\([^"]*\)" :owner "\([^"]*\)".*/\2\/\1/p' "$SEED" |
+  # An entry with :status gone names no repository, so it has no evidence.
+  grep -v ':status gone' "$SEED" |
+    sed -n 's/^ *(repo :name "\([^"]*\)" :owner "\([^"]*\)".*/\2\/\1/p' |
     grep -v -E '^[^/]*/007$' | LC_ALL=C sort -u
 }
 

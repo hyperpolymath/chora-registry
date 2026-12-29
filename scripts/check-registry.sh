@@ -94,6 +94,15 @@ idx_names=$(jq '.by_name | length' "$DATA/index.json")
 [ "$idx_total" = "$rows" ] || fail "index.json total_repos = $idx_total, seed has $rows"
 [ "$idx_names" = "$rows" ] || fail "index.json by_name has $idx_names keys, seed has $rows"
 echo "check-registry: counts agree ($rows)"
+# :status is served for exactly the entries whose (repo :name … seed line
+# carries it. Line-based readers (scripts/export-settings-evidence.sh,
+# scripts/propose-settings-class.sh) skip a gone entry by that line, so a
+# :status written on another line would bring it back into their output.
+line_gone=$(sed -n 's/^ *(repo :name "\([^"]*\)" .*:status gone.*/\1/p' "$SEED" | LC_ALL=C sort)
+json_gone=$(jq -r '.[] | select(.status == "gone") | .name' "$DATA/repos.json" | LC_ALL=C sort)
+[ "$line_gone" = "$json_gone" ] \
+  || fail ":status gone differs between seed (repo :name … lines [$(echo $line_gone)] and repos.json [$(echo $json_gone)]"
+echo "check-registry: $(grep -c . <<<"$json_gone" || true) entr(y/ies) with :status gone, each on its (repo :name … line"
 
 # 5. Identity -------------------------------------------------------------
 # An id is minted once, from the birth path, and never changes (ADR 0008, which

@@ -23,6 +23,10 @@
 ;; under gv-clade-index keeps it (U1) unless the owner rules otherwise.
 ;; (retired …) lists a path whose ids were served and withdrawn (ADR 0007
 ;; remints); those ids are never minted again.
+;; :status gone marks an entry whose path holds no repository (owner, 2026-12-28,
+;; for "games & trivia": "gone"). It is kept with its id, so the id is never
+;; minted again, and consumers skip it. Write :status on the (repo :name …
+;; line: line-based readers look for it there.
 (praxis-deed
   :schema-version  "1.0.0"
   :canonical-name  "chora-registry-seed"
@@ -966,7 +970,7 @@
         (lineage :type standalone)
         (placement :scheme clade-12 :category gm :primary #t))
 
-  (repo :name "games & trivia" :owner "hyperpolymath"
+  (repo :name "games & trivia" :owner "hyperpolymath" :status gone
         :uuid #uuid"efad76a9-90a9-8afc-9560-33cade52d4f2" :minted-in gv-clade-index
         :description "Monorepo — phantom-metal-taste, dicti0nary-attack, candy-crash, etc."
         (lineage :type monorepo)

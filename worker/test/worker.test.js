@@ -185,6 +185,20 @@ describe('search & llm', () => {
       expect(Array.isArray(r.placements)).toBe(true);
     }
   });
+
+  it('GET /v1/llm keeps status gone, as /v1/search does', async () => {
+    const gone = Object.values(INDEX.by_name).filter((r) => r.status === 'gone');
+    expect(gone.length).toBeGreaterThan(0);
+    for (const g of gone) {
+      const { body } = await call(`/v1/llm?q=${encodeURIComponent(g.name)}`);
+      const hit = body.results.find((r) => r.repo === g.name);
+      expect(hit).toBeDefined();
+      expect(hit.status).toBe('gone');
+    }
+    const { body } = await call('/v1/llm?q=proof');
+    for (const r of body.results)
+      if (!INDEX.by_name[r.repo].status) expect(r).not.toHaveProperty('status');
+  });
 });
 
 describe('/c/:ref resolver', () => {

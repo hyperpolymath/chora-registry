@@ -1,7 +1,7 @@
 {
   "total_repos": 332,
   "total_clades": 12,
-  "generated": "2026-12-07T17:47:52Z",
+  "generated": "2026-12-28T23:23:17Z",
   "clades": [
     {
       "code": "fv",
@@ -2870,7 +2870,8 @@
       "lineage": "monorepo",
       "parent": "",
       "description": "Monorepo — phantom-metal-taste, dicti0nary-attack, candy-crash, etc.",
-      "github": "hyperpolymath/games & trivia"
+      "github": "hyperpolymath/games & trivia",
+      "status": "gone"
     },
     "checky-monkey": {
       "name": "checky-monkey",
